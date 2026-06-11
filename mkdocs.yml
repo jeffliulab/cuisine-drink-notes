@@ -1,0 +1,130 @@
+site_name: 刘杰夫的美食美酒笔记
+site_author: Jeff Liu
+site_url: https://jeffliulab.github.io/cuisine-drink-notes/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
+    - navigation.top
+    - navigation.path
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: zh
+          default: true
+          name: 中文
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: "Jeff's Gourmet & Wine Notes"
+          nav_translations:
+            首页: Home
+            总览: Overview
+            # === 顶级分类 ===
+            北方菜: Northern China
+            南方菜: Southern China
+            西洋美食: Western Cuisine
+            东洋美食: East-Asian & Pacific
+            蒸馏酒: Spirits
+            发酵酒: Fermented Wines
+            低度酒: Low-ABV Drinks
+
+nav:
+  - 首页: index.md
+
+  #### 北方菜 ####
+  - 北方菜:
+    - 总览: north/index.md
+    - 北京菜: north/beijing.md
+    - 东北菜: north/dongbei.md
+    - 内蒙古: north/neimenggu.md
+    - 豫菜（河南）: north/henan.md
+    - 陕北: north/shaanbei.md
+    - 甘肃: north/gansu.md
+    - 新疆: north/xinjiang.md
+
+  #### 南方菜 ####
+  - 南方菜:
+    - 总览: south/index.md
+    - 淮扬菜: south/huaiyang.md
+    - 本帮菜（上海）: south/shanghai.md
+    - 浙江·台州: south/zhejiang.md
+    - 徽菜（安徽）: south/anhui.md
+    - 鄂菜（湖北）: south/hubei.md
+    - 湘菜（湖南）: south/hunan.md
+    - 川菜（四川）: south/sichuan.md
+    - 重庆菜: south/chongqing.md
+    - 黔菜（贵州）: south/guizhou.md
+    - 滇菜（云南）: south/yunnan.md
+    - 桂菜（广西）: south/guangxi.md
+    - 粤菜·广府（广东）: south/guangdong.md
+    - 闽菜（福建）: south/fujian.md
+    - 陕南: south/shaannan.md
+
+  #### 西洋美食 ####
+  - 西洋美食:
+    - 总览: foreign-west/index.md
+    - 土耳其菜: foreign-west/turkey.md
+    - 法国菜: foreign-west/france.md
+    - 德国菜: foreign-west/germany.md
+    - 美国菜: foreign-west/usa.md
+    - 加勒比菜: foreign-west/caribbean.md
+    - 墨西哥菜: foreign-west/mexico.md
+
+  #### 东洋美食 ####
+  - 东洋美食:
+    - 总览: foreign-east/index.md
+    - 日本料理: foreign-east/japan.md
+    - 韩国料理: foreign-east/korea.md
+    - 太平洋料理: foreign-east/pacific.md
+
+  #### 蒸馏酒 ####
+  - 蒸馏酒:
+    - 总览: distilled/index.md
+    - 中国白酒: distilled/baijiu.md
+    - 日本烧酎: distilled/shochu.md
+    - 威士忌: distilled/whisky.md
+    - 白兰地: distilled/brandy.md
+    - 伏特加: distilled/vodka.md
+    - 金酒: distilled/gin.md
+    - 朗姆酒: distilled/rum.md
+    - 龙舌兰: distilled/tequila.md
+    - 利口酒: distilled/liqueur.md
+
+  #### 发酵酒 ####
+  - 发酵酒:
+    - 总览: fermented/index.md
+    - 红葡萄酒: fermented/red-wine.md
+    - 白葡萄酒: fermented/white-wine.md
+    - 香槟: fermented/champagne.md
+    - 清酒: fermented/sake.md
+
+  #### 低度酒 ####
+  - 低度酒:
+    - 总览: low-abv/index.md
+    - 啤酒: low-abv/beer.md
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - mdx_truly_sane_lists:
+      nested_indent: 2
+
+extra_javascript:
+  - site_extra_styles/javascripts/tab_dropdown.js
+
+extra_css:
+  - site_extra_styles/stylesheets/extra.css
+  - site_extra_styles/stylesheets/correct_bullet_point.css
