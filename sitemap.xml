@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/baijiu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/baijiu/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/baijiu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/brandy/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/brandy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/brandy/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/gin/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/gin/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/gin/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/liqueur/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/liqueur/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/liqueur/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/rum/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/rum/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/rum/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/shochu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/shochu/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/shochu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/tequila/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/tequila/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/tequila/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/vodka/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/vodka/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/vodka/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/distilled/whisky/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/whisky/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/whisky/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/fermented/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/fermented/champagne/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/champagne/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/champagne/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/fermented/red-wine/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/red-wine/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/red-wine/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/fermented/sake/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/sake/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/sake/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/fermented/white-wine/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/white-wine/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/white-wine/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/japan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/japan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/japan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/korea/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/korea/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/korea/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/pacific/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/pacific/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/pacific/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/caribbean/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/caribbean/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/caribbean/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/france/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/france/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/france/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/germany/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/germany/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/germany/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/mexico/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/mexico/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/mexico/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/turkey/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/turkey/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/turkey/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/usa/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/usa/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/usa/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/low-abv/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/low-abv/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/low-abv/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/low-abv/beer/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/low-abv/beer/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/low-abv/beer/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/beijing/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/beijing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/beijing/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/dongbei/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/dongbei/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/dongbei/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/gansu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/gansu/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/gansu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/henan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/henan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/henan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/neimenggu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/neimenggu/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/neimenggu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/shaanbei/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/shaanbei/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/shaanbei/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/north/xinjiang/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/xinjiang/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/xinjiang/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/anhui/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/anhui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/anhui/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/chongqing/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/chongqing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/chongqing/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/fujian/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/fujian/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/fujian/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/guangdong/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/guangdong/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/guangdong/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/guangxi/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/guangxi/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/guangxi/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/guizhou/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/guizhou/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/guizhou/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/huaiyang/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/huaiyang/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/huaiyang/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/hubei/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/hubei/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/hubei/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/hunan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/hunan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/hunan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/shaannan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/shaannan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/shaannan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/shanghai/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/shanghai/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/shanghai/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/sichuan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/sichuan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/sichuan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/yunnan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/yunnan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/yunnan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/south/zhejiang/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/zhejiang/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/zhejiang/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/baijiu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/baijiu/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/baijiu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/brandy/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/brandy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/brandy/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/gin/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/gin/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/gin/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/liqueur/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/liqueur/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/liqueur/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/rum/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/rum/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/rum/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/shochu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/shochu/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/shochu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/tequila/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/tequila/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/tequila/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/vodka/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/vodka/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/vodka/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/whisky/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/distilled/whisky/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/distilled/whisky/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/champagne/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/champagne/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/champagne/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/red-wine/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/red-wine/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/red-wine/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/sake/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/sake/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/sake/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/white-wine/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/fermented/white-wine/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/fermented/white-wine/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/japan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/japan/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/japan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/korea/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/korea/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/korea/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/pacific/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-east/pacific/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-east/pacific/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/caribbean/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/caribbean/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/caribbean/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/france/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/france/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/france/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/germany/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/germany/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/germany/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/mexico/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/mexico/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/mexico/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/turkey/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/turkey/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/turkey/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/usa/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/foreign-west/usa/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/foreign-west/usa/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/low-abv/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/low-abv/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/low-abv/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/low-abv/beer/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/low-abv/beer/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/low-abv/beer/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/beijing/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/beijing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/beijing/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/dongbei/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/dongbei/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/dongbei/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/gansu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/gansu/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/gansu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/henan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/henan/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/henan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/neimenggu/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/neimenggu/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/neimenggu/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/shaanbei/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/shaanbei/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/shaanbei/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/north/xinjiang/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/north/xinjiang/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/north/xinjiang/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/anhui/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/anhui/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/anhui/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/chongqing/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/chongqing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/chongqing/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/fujian/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/fujian/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/fujian/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/guangdong/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/guangdong/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/guangdong/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/guangxi/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/guangxi/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/guangxi/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/guizhou/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/guizhou/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/guizhou/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/huaiyang/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/huaiyang/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/huaiyang/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/hubei/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/hubei/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/hubei/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/hunan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/hunan/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/hunan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/shaannan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/shaannan/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/shaannan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/shanghai/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/shanghai/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/shanghai/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/sichuan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/sichuan/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/sichuan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/yunnan/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/yunnan/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/yunnan/"/>
+    </url>
+    <url>
+        <loc>https://jeffliulab.github.io/cuisine-drink-notes/en/south/zhejiang/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://jeffliulab.github.io/cuisine-drink-notes/en/south/zhejiang/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://jeffliulab.github.io/cuisine-drink-notes/south/zhejiang/"/>
+    </url>
+</urlset>
